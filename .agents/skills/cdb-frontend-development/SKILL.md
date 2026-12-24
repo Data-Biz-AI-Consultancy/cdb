@@ -10,6 +10,8 @@ description: >-
 
 The CDB frontend is built with **Next.js 15 (App Router)**, **React 19**, **Tailwind CSS**, and **TypeScript**.
 
+Product positioning: [`docs/POSITIONING.md`](../../../docs/POSITIONING.md). When implementing the landing route, follow [`docs/DAILY_HOME_SPEC.md`](../../../docs/DAILY_HOME_SPEC.md): `/` becomes Daily Home (who, when, why), not a contact inventory. Until that slice ships, [`src/frontend/src/app/page.tsx`](../../../src/frontend/src/app/page.tsx) remains the counts dashboard.
+
 ---
 
 ## 1. Directory Structure & App Router Routing
@@ -18,7 +20,7 @@ The CDB frontend is built with **Next.js 15 (App Router)**, **React 19**, **Tail
 src/frontend/src/
 ├── app/
 │   ├── layout.tsx         ← Global root shell (Navbar, Theme, Sidebar)
-│   ├── page.tsx           ← Dashboard overview
+│   ├── page.tsx           ← Counts dashboard today; Daily Home is specified in docs/DAILY_HOME_SPEC.md
 │   ├── persons/           ← Contact directory & golden profile views
 │   ├── companies/         ← Company directory & AI Account Briefs
 │   ├── review/            ← Entity resolution candidate review queue

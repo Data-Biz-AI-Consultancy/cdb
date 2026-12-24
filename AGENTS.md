@@ -42,3 +42,5 @@ Operational procedures, runbooks, and deep architectural specs are codified as p
 - **[cdb-frontend-development](.agents/skills/cdb-frontend-development/SKILL.md)**: Next.js 15 App Router architecture, UI components, API client, Vitest.
 - **[cdb-api-client-patterns](.agents/skills/cdb-api-client-patterns/SKILL.md)**: Auth headers, pagination envelopes, error handling, bulk operations.
 - **[cdb-jager-integration](.agents/skills/cdb-jager-integration/SKILL.md)**: Architectural boundaries, REST API communication (`X-API-Key`), MotherDuck OLAP sync, and network port mappings.
+
+Product ICP, USP, and killer features: [`docs/POSITIONING.md`](docs/POSITIONING.md). Next product slice: [`docs/DAILY_HOME_SPEC.md`](docs/DAILY_HOME_SPEC.md).

@@ -6,6 +6,7 @@ CDB provides a RESTful API built on **FastAPI**.
 - **ReDoc Documentation**: `http://localhost:8000/redoc`
 - **OpenAPI JSON Spec**: `http://localhost:8000/openapi.json`
 - **Client & Integration Guide**: [CDB API Client Patterns Skill](../../../../.agents/skills/cdb-api-client-patterns/SKILL.md)
+- **Daily Home (specified, not implemented)**: [DAILY_HOME_SPEC.md](../../../../docs/DAILY_HOME_SPEC.md) — planned `GET /api/v1/home`, keep-in-touch, conversation memory, and conversation starters
 
 ---
 

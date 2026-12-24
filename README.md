@@ -5,7 +5,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1.svg?logo=postgresql&logoColor=white)](https://postgresql.org)
 
-**CDB (Client DataBase)** is an open-source, AI & ML-native, self-hosted personal CRM and Customer Data Platform (CDP) designed to give professionals a single, unified view of everyone they know — across all channels and tools.
+**CDB (Client DataBase)** is an open-source, AI & ML-native, self-hosted business relationship OS and Customer Data Platform (CDP). It gives founder-led firms a single view of the people and accounts they sell through, then runs follow-up on autopilot.
 
 ---
 
@@ -22,25 +22,29 @@
 
 ## 🎯 Product Vision & Design Principles
 
-> **Vision**: Give every professional — from solo consultants to growing teams — the same depth of customer intelligence and relationship context that enterprise CRMs provide, without the cost, vendor lock-in, or manual entry fatigue.
+> **Vision**: Give founder-led B2B firms the relationship memory and follow-through of an enterprise CRM, then turn a fading relationship into a deal, a delivery risk, or a retained account — without the cost, vendor lock-in, or manual entry fatigue.
+
+Locked ICP, USP, and killer features: [`docs/POSITIONING.md`](docs/POSITIONING.md). Daily Home slice: [`docs/DAILY_HOME_SPEC.md`](docs/DAILY_HOME_SPEC.md).
 
 1. **People-First Data Model**: The individual person is the primary unit of relationship value, not an ephemeral lead or deal ticket.
 2. **Source-Agnostic Ingestion**: Ingest seamlessly from LinkedIn exports, Notion meeting notes, spreadsheets, and emails without being locked into proprietary formats.
 3. **Transparent & Auditable ER**: Entity resolution decisions are visible and directly reviewable side-by-side by the user rather than hidden in a black box.
 4. **Data Sovereignty & Privacy**: 100% self-hostable with Docker Compose. Your data, identity mappings, and contact records never leave your own PostgreSQL database.
-5. **Grows With Your Team**: Engineered for solo use today, boutique consultancies tomorrow, and multi-user mid-market teams as you scale.
+5. **Grows With the Firm**: Engineered for a 2–15 person relationship-led firm first. Mid-market is a later expansion.
 
 ---
 
 ## 👥 Target Personas & Use Cases
 
-* **Solo Professional & Consultant**:
-  - *Challenge*: Contacts scattered across LinkedIn exports, email threads, and meeting notes; forgetting past context or missing timely follow-ups.
-  - *Solution*: One-click ingestion, automatic cross-source deduplication, unified profile history, and consolidated interaction logs.
-* **Boutique Teams & Consultancies (3–15 people)**:
-  - *Challenge*: Multiple teammates tracking the same contact across disconnected spreadsheets without a shared pipeline.
-  - *Solution*: Shared team-wide directory, unified company relationship graphs, collaborative deal pipeline, and active client engagement delivery tracking.
-* **Growth & Mid-Market Organizations (50–500 FTE)**:
+Canonical ICP: [`docs/POSITIONING.md`](docs/POSITIONING.md).
+
+* **Founder or partner at a 2–15 person firm** *(primary ICP)*:
+  - *Challenge*: Meetings happen constantly; follow-ups live across LinkedIn, email, Notion, and WhatsApp; warm relationships go quiet.
+  - *Solution*: Daily Home (who, when, why), keep-in-touch on champions and accounts, conversation memory, and one-click conversion into a deal or delivery risk.
+* **Relationship-led teams (5–25 people)** *(secondary ICP)*:
+  - *Challenge*: Multiple teammates tracking the same person without shared ownership or commercial context.
+  - *Solution*: Shared directory, company graph, pipeline, engagements, and later who-on-the-team-knows-whom.
+* **Growth & Mid-Market Organizations (50–500 FTE)** *(later expansion)*:
   - *Challenge*: Enterprise CRMs are rigid, expensive, and require tedious manual entry.
   - *Solution*: API-first ingestion, high-speed rule & ML entity resolution, clean architecture, and PostgreSQL 16 database portability.
 
@@ -335,7 +339,7 @@ Product specifications live in [`docs/`](docs/README.md). Colocated implementati
 
 | Specification | Location | Purpose |
 |---------------|----------|---------|
-| **Product specs** | [`docs/`](docs/README.md) | PRD, schema, API, entity resolution, data migration, implementation plan |
+| **Product specs** | [`docs/`](docs/README.md) | Positioning, Daily Home, PRD, schema, API, entity resolution, data migration, implementation plan |
 | **Repository Skills Index** | [`.agents/skills/`](.agents/skills/) | On-demand developer workflows (release, migrations, ER, connectors, signals, DB ops, frontend) |
 | **Database Architecture** | [`src/backend/db/README.md`](src/backend/db/README.md) | PostgreSQL 16 schema reference and ER diagram |
 | **API Overview** | [`src/backend/cdb/api/README.md`](src/backend/cdb/api/README.md) | REST API domain routers and global conventions (also see live `/docs`) |
@@ -377,8 +381,8 @@ The existence of CDB Hub does **not** affect the open-source status, licensing, 
   - Unified views for Persons, Companies, Entity Resolution review queue
   - Full pipeline tracking for Activities, Leads, Opportunities, and active Client Engagements
   - Data ingestion test portal and System & Platform Settings
-- [ ] **Phase 3 — ML Entity Resolution & Enriched Channels** (Gmail, Calendar)
-- [ ] **Phase 4 — Segments, Advanced Integrations & RBAC**
+- [ ] **Phase 3 — Daily Home & Enriched Channels** (keep-in-touch, conversation memory, Gmail, Calendar, ML ER)
+- [ ] **Phase 4 — Segments, who-knows-whom, Advanced Integrations & RBAC**
 
 ---
 

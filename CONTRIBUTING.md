@@ -1,6 +1,6 @@
 # Contributing to CDB (Client DataBase)
 
-Thank you for your interest in contributing to CDB! As an open-source, AI & ML-native personal CRM and customer intelligence platform, we welcome community contributions.
+Thank you for your interest in contributing to CDB! As an open-source, AI & ML-native business relationship OS and customer intelligence platform, we welcome community contributions. Product ICP and USP: [docs/POSITIONING.md](docs/POSITIONING.md).
 
 ---
 

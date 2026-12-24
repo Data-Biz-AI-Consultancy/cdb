@@ -8,10 +8,11 @@ For development guidelines, UI conventions, and API client usage, see the [Front
 
 ## 🧭 Navigation & Routes Index
 
-The application is structured into four primary functional categories:
+The application is structured into four primary functional categories. `/` is a counts dashboard today. The specified landing experience is Daily Home ([`docs/DAILY_HOME_SPEC.md`](../../docs/DAILY_HOME_SPEC.md)): who to contact, when, and why.
 
 | Category | Route | Description |
 |----------|-------|-------------|
+| **Home** | `/` | Counts dashboard today; Daily Home specified, not implemented |
 | **Directory** | `/persons` | Golden contact profiles, career timelines, and audit changelog (`person_history`) |
 | | `/companies` | Company profiles, employee links, and **AI Account Intelligence Briefs** |
 | | `/review` | Interactive side-by-side Entity Resolution merge review queue |

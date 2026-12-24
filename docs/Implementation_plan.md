@@ -4,7 +4,7 @@
 
 ## Background
 
-The existing `cdp` code inside the Regia repo is a FastAPI service with processors for LinkedIn, Notion meeting notes, manual data, and entity resolution. It connects to an isolated `cdp` PostgreSQL database. The goal is to **extract it into its own standalone product** — with its own repo, backend, frontend, database, and identity — targeting a growth path from solo use → small team → mid-market (200–500 FTE).
+The existing `cdp` code inside the Regia repo is a FastAPI service with processors for LinkedIn, Notion meeting notes, manual data, and entity resolution. It connects to an isolated `cdp` PostgreSQL database. The goal is to **extract it into its own standalone product** — with its own repo, backend, frontend, database, and identity — targeting founder-led B2B firms of 2–15 people first, then relationship-led teams, with mid-market as a later expansion.
 
 ---
 
@@ -13,9 +13,10 @@ The existing `cdp` code inside the Regia repo is a FastAPI service with processo
 | Attribute | Value |
 |-----------|-------|
 | **Name** | **CDB** (Client DataBase) |
-| **Type** | Open-source personal CRM / CDP |
+| **Type** | Open-source business relationship OS / CDP |
 | **Hosting** | Self-hosted (Docker Compose, one-command setup) with optional paid cloud tier |
-| **Target users** | Solo → small team → mid-market |
+| **Target users** | 2–15 person relationship-led firms → 5–25 person teams → mid-market later |
+| **Positioning** | [POSITIONING.md](POSITIONING.md); Daily Home: [DAILY_HOME_SPEC.md](DAILY_HOME_SPEC.md) |
 | **License** | Suggested: Apache 2.0 (permissive, enterprise-friendly) |
 
 ---
@@ -415,6 +416,8 @@ A single Nginx on the VPS host routes:
 | Backend | Python 3.12 + FastAPI |
 | Database | PostgreSQL 16 (own container, port 5433 on host) |
 | Entity Resolution | Hybrid: rule-based first, ML fallback for ambiguous cases |
+| ICP / USP | Locked in [POSITIONING.md](POSITIONING.md): 2–15 person relationship-led firms; follow-up autopilot that converts to commercial action |
+| Next product slice | Daily Home, keep-in-touch, conversation memory ([DAILY_HOME_SPEC.md](DAILY_HOME_SPEC.md)) |
 
 ## Remaining Open Questions
 
