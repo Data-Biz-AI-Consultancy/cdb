@@ -2,6 +2,8 @@
 
 The **Signals Engine** continuously scans contacts, companies, pipeline deals, and engagements for high-impact commercial opportunities and relationship risks.
 
+Daily Home ([`docs/DAILY_HOME_SPEC.md`](../../../../../docs/DAILY_HOME_SPEC.md)) is specified as the morning work queue. `unanswered_conversation` feeds Reconnect. `leadership_change` feeds Important changes. `dormant_strategic_account` and `expiring_contract` feed Account risk. Signals Radar remains the investigation surface. Home is not implemented yet; `/` is still a counts dashboard.
+
 For step-by-step instructions on implementing new detectors, adding NBA playbooks, and testing, see the [Signal Detection Skill](../../../../.agents/skills/cdb-signal-detection/SKILL.md).
 
 Internal participants come from `Person.is_internal` and `is_last_speaker_host`. Both read the single-organization policy in `cdb.core.internal_identity` (`attributes.is_internal`, an `internal` tag, configured member emails, email domains, and host-name tokens). Schema routing and tenant registries stay in CDB Hub.

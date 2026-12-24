@@ -1,5 +1,5 @@
 """
-CDB (Client DataBase) - Open-source Personal CRM & Customer Data Platform.
+CDB (Client DataBase) - Open-source business relationship OS and Customer Data Platform.
 
 MIT Licensed core engine for organizational single-tenant deployment and operation.
 """

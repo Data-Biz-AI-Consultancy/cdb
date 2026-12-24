@@ -6,6 +6,8 @@ Colocated implementation notes stay next to the code: [database](../src/backend/
 
 | Spec | Purpose |
 | --- | --- |
+| [POSITIONING.md](POSITIONING.md) | Locked ICP, USP, and killer features for CDB as a business product |
+| [DAILY_HOME_SPEC.md](DAILY_HOME_SPEC.md) | Daily Home, keep-in-touch, reconnect, conversation memory, and AI drafts |
 | [PRD.md](PRD.md) | Product requirements, personas, and success criteria |
 | [DATABASE_SCHEMA.md](DATABASE_SCHEMA.md) | PostgreSQL tables, relationships, and constraints |
 | [API_SPEC.md](API_SPEC.md) | REST API contract |

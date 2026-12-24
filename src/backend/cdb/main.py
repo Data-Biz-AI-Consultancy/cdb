@@ -37,7 +37,7 @@ def create_application() -> FastAPI:
     application = FastAPI(
         title=settings.PROJECT_NAME,
         version=settings.VERSION,
-        description="CDB (Client DataBase) - Open-source Personal CRM & Customer Data Platform",
+        description="CDB (Client DataBase) - Open-source business relationship OS and Customer Data Platform",
         lifespan=lifespan,
     )
 

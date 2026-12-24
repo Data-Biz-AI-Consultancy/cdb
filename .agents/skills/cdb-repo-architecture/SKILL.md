@@ -10,7 +10,7 @@ description: >-
 # CDB Open Core Repository & Boundary Architecture
 
 CDB follows the **Open Core** model:
-- **`cdb` (Public Core)**: Distributed under the **MIT License** as an open-source, AI/ML-native, self-hosted personal CRM and Customer Data Platform (CDP) engine.
+- **`cdb` (Public Core)**: Distributed under the **MIT License** as an open-source, AI/ML-native, self-hosted business relationship OS and Customer Data Platform (CDP) engine. ICP and USP: [`docs/POSITIONING.md`](../../../docs/POSITIONING.md).
 - **`cdb-hub` / `cdb-cloud` (Private SaaS)**: Managed commercial SaaS platform and privacy-preserving network built on top of the pinned `cdb` core engine package.
 
 ---

@@ -27,6 +27,8 @@ signals/__init__.py      ← exports detect_all_signals()
 
 Full reference: [`signals/README.md`](../../src/backend/cdb/services/signals/README.md)
 
+Daily Home ([`docs/DAILY_HOME_SPEC.md`](../../../docs/DAILY_HOME_SPEC.md)) is the work queue for `unanswered_conversation`, `leadership_change`, `dormant_strategic_account`, and `expiring_contract`. Signals Radar stays the investigation view. When adding or changing those detectors, keep Home surfacing in mind: every Home row needs a commercial reason.
+
 `Person.is_internal` and `is_last_speaker_host` use the single-organization policy in `cdb.core.internal_identity`. Explicit markers are `attributes.is_internal` and a tag containing `internal`. Email domains, exact member emails, and host-name tokens come from settings or a policy registered by the embedding process. Do not hardcode a personal name or an employer domain. Schema routing and tenant registries stay in CDB Hub.
 
 ---

@@ -4,7 +4,7 @@ import SimpleNav from '@/components/SimpleNav';
 
 export const metadata: Metadata = {
   title: 'CDB — Client DataBase',
-  description: 'AI & ML-native personal CRM & CDP',
+  description: 'AI & ML-native business relationship OS and CDP',
   icons: {
     icon: [
       { url: '/icon.svg', type: 'image/svg+xml' },

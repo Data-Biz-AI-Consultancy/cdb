@@ -199,7 +199,7 @@ export default function HomePage() {
               CDB <span className="text-emerald-400 font-light">| Client DataBase</span>
             </h1>
             <p className="text-sm sm:text-base text-slate-300 mt-2 max-w-2xl">
-              AI & ML-native personal CRM & CDP — unifying contact identities, communication streams, business leads, and active client engagements into a single self-hosted system of record.
+              AI & ML-native business relationship OS and CDP — unifying contact identities, communication streams, business leads, and active client engagements into a single self-hosted system of record.
             </p>
           </div>
           <div className="flex items-center gap-3 shrink-0">

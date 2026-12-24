@@ -1,8 +1,8 @@
 # CDB — Product Requirements Document (PRD)
 
-**Version**: 0.1 (Draft)
-**Status**: Under Review
-**Last Updated**: 2026-08-20
+**Version**: 0.2
+**Status**: ICP and USP locked; Daily Home specified
+**Last Updated**: 2026-12-24
 
 > **Org architecture:** CDB is a satellite product ([codice repo classification](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/docs/repo-classification.md)). Regia consumes it over HTTP and does not absorb it ([ADR 0006](https://github.com/Data-Biz-AI-Consultancy/codice/blob/main/adr/0006-nexus-operator-monolith.md)). Canonical product home: [Data-Biz-AI-Consultancy/cdb](https://github.com/Data-Biz-AI-Consultancy/cdb). Org contracts: [codice](https://github.com/Data-Biz-AI-Consultancy/codice).
 
@@ -12,9 +12,11 @@
 
 ### What is CDB?
 
-**CDB (Client DataBase)** is an open-source, self-hosted personal CRM and Customer Data Platform (CDP) designed to give professionals a single, unified view of everyone they know — across all channels and tools.
+**CDB (Client DataBase)** is an open-source, self-hosted business relationship OS and Customer Data Platform (CDP). It gives founder-led firms a single view of the people and accounts they sell through, then runs follow-up on autopilot.
 
-CDB solves a fundamental problem: your professional network is scattered across LinkedIn, email, WhatsApp, meeting notes, spreadsheets, and every SaaS tool you use. No single place holds the full picture of a person. CDB is that place.
+CDB solves a fundamental problem: client and partner context is scattered across LinkedIn, email, WhatsApp, meeting notes, spreadsheets, and every SaaS tool the firm uses. No single place holds the full picture of a person or account. CDB is that place.
+
+Locked ICP, USP, and killer features: [POSITIONING.md](POSITIONING.md). Daily Home slice: [DAILY_HOME_SPEC.md](DAILY_HOME_SPEC.md).
 
 At its core, CDB:
 - **Unifies** person and company data from many sources into a single golden record per entity
@@ -24,7 +26,7 @@ At its core, CDB:
 
 ### Vision Statement
 
-> Give every professional — from solo consultants to growing teams — the same quality of customer intelligence that enterprise CRMs provide, without the cost, lock-in, or complexity.
+> Give founder-led B2B firms the relationship memory and follow-through of an enterprise CRM, then turn a fading relationship into a deal, a delivery risk, or a retained account — without the cost, lock-in, or complexity.
 
 ### Design Principles
 
@@ -32,33 +34,47 @@ At its core, CDB:
 2. **Source-agnostic**: Any data source can feed into CDB. The product is not tied to any single platform.
 3. **Transparent by default**: Entity resolution decisions are visible and overridable by the user.
 4. **Open and self-hostable**: One `docker compose up -d` to run it. No SaaS required.
-5. **Grows with you**: Designed for solo use today, small team tomorrow, mid-market the day after.
+5. **Grows with the firm**: Designed for a 2–15 person relationship-led firm first. Mid-market is a later expansion.
 
 ---
 
 ## 2. Target Users & Personas
 
-### Persona 1: Solo Professional *(Initial target)*
-**Who**: Consultant, founder, investor, sales professional operating individually.
-**Pain**: Contacts scattered across LinkedIn exports, email threads, and Notion notes. No memory of last interaction. Misses follow-ups.
-**Goal**: One place to see who they know, how they know them, and what's pending.
-**Key needs**: Fast import of LinkedIn connections, automatic deduplication, simple activity log.
+Canonical ICP: [POSITIONING.md](POSITIONING.md).
 
-### Persona 2: Small Team *(3–10 people)*
-**Who**: Early-stage startup, boutique consultancy, fund.
-**Pain**: Multiple people track the same person in different tools. No shared pipeline.
-**Goal**: Shared, team-wide view of contacts and deals.
-**Key needs**: Multi-user access, shared opportunity pipeline, team activity feed, role-based access.
+### Persona 1: Founder or partner at a 2–15 person firm *(Primary ICP)*
+**Who**: Founder, partner, or head of delivery at a boutique consultancy, agency, fractional practice, specialist recruiter, or partnership-led startup.
+**Pain**: Meetings happen constantly. Follow-ups live in LinkedIn, email, Notion, and WhatsApp. Warm relationships go quiet. HubSpot feels like a sales machine.
+**Goal**: Never walk into a client, candidate, investor, or partner conversation cold, and never let a warm relationship fade for months.
+**Key needs**: Daily Home (who, when, why), keep-in-touch on champions and accounts, conversation memory, commercial conversion from a nudge.
 
-### Persona 3: Mid-Market Team *(50–500 FTE)*
+### Persona 2: Relationship-led team *(5–25 people, secondary ICP)*
+**Who**: VC, search firm, foundation, or agency that sells through who-knows-whom.
+**Pain**: Multiple people track the same person. No shared ownership of the relationship. No commercial objects on the personal CRM.
+**Goal**: Shared view of contacts, deals, and delivery, including who on the team owns the relationship.
+**Key needs**: Multi-user access, shared timeline with private notes, opportunity and engagement context, role-based access.
+
+### Persona 3: Mid-Market Team *(50–500 FTE, later expansion)*
 **Who**: Growth-stage company, professional services firm, VC fund.
 **Pain**: Existing CRMs are expensive, rigid, and require manual data entry.
 **Goal**: Automated, high-quality contact intelligence platform integrated with existing workflows.
 **Key needs**: API-first integration, ML entity resolution, segment evaluation, audit logs, SSO.
 
+**Anti-ICP:** enterprise sales orgs that want forecasting, sequences, and CPQ; friends-and-family rolodex users; teams that will not connect at least one live channel.
+
 ---
 
 ## 3. Core Features
+
+Killer features and ranking: [POSITIONING.md](POSITIONING.md). Daily Home is specified in [DAILY_HOME_SPEC.md](DAILY_HOME_SPEC.md) and is the next product slice. Until it ships, `/` remains a counts dashboard.
+
+### 3.0 Daily Home *(specified, not implemented)*
+**As a user, I want CDB to open on who to contact today, when, and why, so follow-up runs without a spreadsheet.**
+
+- Morning sections: Today, Reconnect, Keep-in-touch, Important changes, Account risk, Reminders
+- Every row carries a commercial reason and can draft a starter or convert to an opportunity
+- Keep-in-touch cadences on people and strategic accounts
+- Conversation memory notes from LinkedIn and Notion first; Gmail, Calendar, and WhatsApp later
 
 ### 3.1 Unified Contact Profile
 **As a user, I want a single profile for every person I know, regardless of where I met them or what tool they came from.**
@@ -151,6 +167,12 @@ New → Contacted → Qualified → Converted (→ Opportunity) / Disqualified
 ---
 
 ## 4. Key UX Screens
+
+### 🏠 Daily Home *(specified)*
+- Default landing route `/`
+- Who to contact today, with commercial reason
+- Draft starter, snooze, mark done, convert to opportunity
+- Spec: [DAILY_HOME_SPEC.md](DAILY_HOME_SPEC.md)
 
 ### 👤 People
 
@@ -267,6 +289,7 @@ New → Contacted → Qualified → Converted (→ Opportunity) / Disqualified
 |-----------|--------|
 | Persons list (1,000 records) | < 200ms |
 | Person detail page | < 300ms |
+| Daily Home (`GET /api/v1/home`) | < 400ms |
 | ER rule-based run (10k records) | < 60s |
 | LinkedIn ingestion (500 connections) | < 30s |
 
@@ -303,8 +326,8 @@ See [Implementation_plan.md](Implementation_plan.md) for full technical details.
 | **Phase 0** | Repo scaffold, Docker Compose, DB migrations, auth skeleton | Immediate |
 | **Phase 1** | Core CRUD API, migrate ingestion from Regia, rule-based ER | Weeks 1–3 |
 | **Phase 2** | Frontend MVP (all 4 entity screens + ER Review Queue) | Weeks 3–6 |
-| **Phase 3** | ML entity resolution, Gmail integration, Calendar | Weeks 6–10 |
-| **Phase 4** | WhatsApp/Facebook, RBAC, Segments, SSO, hosted cloud tier | Ongoing |
+| **Phase 3** | Daily Home, keep-in-touch, conversation memory, ML entity resolution, Gmail, Calendar | Next product slice |
+| **Phase 4** | WhatsApp/Facebook, who-knows-whom, RBAC, Segments, SSO, hosted cloud tier | Ongoing |
 
 ---
 
