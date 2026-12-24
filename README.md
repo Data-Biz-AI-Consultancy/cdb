@@ -320,6 +320,7 @@ cdb/
 │       ├── README.md                  # Frontend Architecture & App Router specification
 │       └── vitest.config.ts
 ├── scripts/                           # Database cloning & management utilities
+├── docs/                              # Product specs (PRD, schema, API, ER, migration)
 ├── docker-compose.yml
 ├── .env.example
 ├── README.md                          # Root system overview & quickstart
@@ -330,10 +331,11 @@ cdb/
 
 ## 📖 Documentation Index
 
-All core technical specifications and developer skills are colocated directly alongside their respective codebase modules:
+Product specifications live in [`docs/`](docs/README.md). Colocated implementation notes and developer skills sit next to their modules:
 
 | Specification | Location | Purpose |
 |---------------|----------|---------|
+| **Product specs** | [`docs/`](docs/README.md) | PRD, schema, API, entity resolution, data migration, implementation plan |
 | **Repository Skills Index** | [`.agents/skills/`](.agents/skills/) | On-demand developer workflows (release, migrations, ER, connectors, signals, DB ops, frontend) |
 | **Database Architecture** | [`src/backend/db/README.md`](src/backend/db/README.md) | PostgreSQL 16 schema reference and ER diagram |
 | **API Overview** | [`src/backend/cdb/api/README.md`](src/backend/cdb/api/README.md) | REST API domain routers and global conventions (also see live `/docs`) |
